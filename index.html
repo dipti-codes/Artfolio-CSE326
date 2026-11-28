@@ -1,24 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Artfolio | Creative Portfolio Platform</title>
-
-    <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artfolio – Online Portfolio for Artists &amp; Creatives</title>
+<meta name="description" content="Create a portfolio, upload your work and get discovered. Browse, search, like and comment on creative work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('artfolio_theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <h1>Artfolio</h1>
-        <p>A Creative Space for Artists</p>
-    </header>
-
-    <main>
-        <h2>Showcase Your Creativity</h2>
-        <p>Discover a platform where artists can present their work and connect with others.</p>
-    </main>
-
-    <script src="assets/js/main.js"></script>
+<a class="skip" href="#app">Skip to content</a>
+<header class="top">
+  <a class="logo" href="#/">Artfolio</a>
+  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" data-act="menu">☰</button>
+  <nav id="nav" aria-label="Main"></nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">Artfolio · Team TriX · <a href="#/about">About us</a> · <a href="#/contact">Contact</a> · contact@artfolio.com</footer>
+<dialog id="dlg" aria-label="Work details"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
 </body>
 </html>
